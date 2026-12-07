@@ -293,3 +293,36 @@ routes:
     mimeType: application/json
     statusCode: 409
     statusText: Conflict
+  - name: /member
+    meta:
+      id: mock-route_35b97a96d3a344f08f65a9ac8debeb1d
+      created: 1796664011670
+      modified: 1796664071776
+    body: |-
+      {% if req.queryParams.id == 'MBR123' %}
+      {
+        "memberId": "MBR123",
+        "firstName": "Alex",
+        "lastName": "Rivera",
+        "email": "alex.rivera@example.com",
+        "tier": "silver",
+        "pointsBalance": 4820,
+        "enrolledAt": "2023-11-02T00:00:00Z"
+      }
+      {% elsif req.queryParams.id == 'MBR456' %}
+      {
+        "memberId": "MBR456",
+        "firstName": "Jordan",
+        "lastName": "Okafor",
+        "email": "jordan.okafor@example.com",
+        "tier": "gold",
+        "pointsBalance": 18400,
+        "enrolledAt": "2021-06-15T00:00:00Z"
+      }
+      {% else %}
+      {}
+      {% endif %}
+    method: GET
+    mimeType: application/json
+    statusCode: 200
+    statusText: OK

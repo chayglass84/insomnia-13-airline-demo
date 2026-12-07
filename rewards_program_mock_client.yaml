@@ -26,11 +26,11 @@ collection:
         dynamic (query-param-driven) responses.
     children:
       - url: "{{ _.base_url }}/members/MBR123"
-        name: Get member
+        name: Get Alex
         meta:
           id: req_5c33c0bebbb9d71c7d2a3d7aedbb18ba
           created: 1790002700010
-          modified: 1790006047493
+          modified: 1796664107383
           isPrivate: false
           description: ""
           sortKey: -1790002700010
@@ -179,7 +179,7 @@ collection:
         meta:
           id: req_b65e8f9722d51dd2c4e91ea540a98e2b
           created: 1790002700070
-          modified: 1790005792222
+          modified: 1796663822180
           isPrivate: false
           description: ""
           sortKey: -1790002700070
@@ -203,6 +203,33 @@ collection:
             real backend yet either.
           sortKey: -1790002700080
         method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/member"
+        name: Find Member
+        meta:
+          id: req_5ef82dde655e4d1ea67fc5145d345c84
+          created: 1796664123295
+          modified: 1796664163213
+          isPrivate: false
+          description: ""
+          sortKey: -1790001628454
+        method: GET
+        parameters:
+          - name: id
+            value: MBR123
+            description: ""
+            disabled: false
+        headers:
+          - name: Accept
+            value: application/json
+            disabled: false
         settings:
           renderRequestBody: true
           encodeUrl: true
